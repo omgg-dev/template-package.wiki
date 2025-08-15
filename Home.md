@@ -46,9 +46,9 @@ This wiki contains all the documentation you need to start working with this tem
 | **Page** | **Description** |
 |----------|-----------------|
 | [Development Standards](https://github.com/omgg-dev/template-package/wiki/Development-Standard) | Coding conventions, Pull Request templates, and issue guidelines. |
-| Creating a New Package | Step-by-step guide to start a new package from this template. |
-| CI/CD Workflows | How package building and exporting work. |
-| Package Structure | Explanation of the Unity package layout used in this template. |
+| [Creating a New Package](https://github.com/omgg-dev/template-package/wiki/Creating-a-New-Package) | Step-by-step guide to start a new package from this template. |
+| [CI/CD Workflows](https://github.com/omgg-dev/template-package/wiki/CI-CD-Workflows) | How package building and exporting work. |
+| [Package Structure](https://github.com/omgg-dev/template-package/wiki/Package-Structure) | Explanation of the Unity package layout used in this template. |
 
 ---
 
