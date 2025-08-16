@@ -1,4 +1,4 @@
-```bash
+```lua
 OMGG/Package/PACKAGE_NAME
 │── OMGG.PACKAGE_NAME.asmdef
 │── Demo/
