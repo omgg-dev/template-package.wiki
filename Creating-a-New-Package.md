@@ -108,6 +108,20 @@ An updated `README.md` explaining the purpose of the package.
 
 ---
 
+**8️⃣ Enable the Wiki (Optional but Recommended)**
+
+By default, repositories created from a template **do not have a Wiki enabled**.
+If your package requires documentation, you must activate it manually:
+
+1. Go to your repository on GitHub.
+2. Navigate to:
+   **Settings → Features → Wiki**
+3. Check the **Wiki** option to enable it.
+
+📌 Once enabled, you can start documenting your package directly in the repository Wiki.
+
+---
+
 ### ✅ Summary
 
 - Create the repo from [template-package](https://github.com/omgg-dev/template-package).
