@@ -61,10 +61,10 @@ Before opening Unity, you need to configure the repository secrets for CI/CD.
 2.  Navigate to:
 **Settings → Secrets and variables → Actions**
 3.  Add the following secrets:
-| **Secret** | **Description** |
-|------------|-----------------|
-| `UNITY_LICENSE` | Unity license file (ULF) contents. |
-| `UNITY_EMAIL` | Unity account email. |
+| **Secret**       | **Description** |
+| ---------------- | --------------- |
+| `UNITY_LICENSE`  | Unity license file (ULF) contents. |
+| `UNITY_EMAIL`    | Unity account email. |
 | `UNITY_PASSWORD` | Unity account password. |
 
 📌 Full explanation available in the [CI/CD Workflows](https://github.com/omgg-dev/template-package/wiki/CI-CD-Workflows) page.
