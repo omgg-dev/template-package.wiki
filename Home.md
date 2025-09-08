@@ -61,7 +61,7 @@ This wiki contains all the documentation you need to start working with this tem
 
 ### 💡 How to Use This Template
 
-1.  Follow the instructions in Creating a [New Repository]().
+1.  Follow the instructions in Creating a [New Repository](https://github.com/omgg-dev/template-package/wiki/Creating-a-New-Package).
 2.  Customize your package content while keeping the core structure intact.
 3.  Maintain consistency with the [Development Standards](https://github.com/omgg-dev/template-package/wiki/Development-Standard).
 
