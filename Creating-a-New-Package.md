@@ -48,6 +48,9 @@ This will automatically:
 - Update the Unity project name.
 - Rename the package folder inside `OMGG/Package/PACKAGE_NAME`.
 - Update assembly definitions (`OMGG.PACKAGE_NAME.asmdef`) and all references.
+- Update the `README.md` badges. If the name of the GitHub repository is different from the one entered with the script, manually edit the badges in `README.md`:
+  - Workflows Status Badge
+  - Commits badge
 
 📌 **Important:** Always run this step immediately after creating a new repository to avoid conflicts later.
 
