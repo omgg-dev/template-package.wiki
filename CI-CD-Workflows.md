@@ -7,7 +7,6 @@ This page explains the **Continuous Integration / Continuous Deployment (CI/CD)*
 
 ---
 
-
 ### 🎯 Purpose
 
 The CI/CD workflow automates:
