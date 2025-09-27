@@ -51,6 +51,7 @@ This will automatically:
 - Update the `README.md` badges. If the name of the GitHub repository is different from the one entered with the script, manually edit the badges in `README.md`:
   - Workflows Status Badge
   - Commits badge
+- Update `Exporter.cs` to point to the new package name so CI/CD package export works correctly.
 
 📌 **Important:** Always run this step immediately after creating a new repository to avoid conflicts later.
 
@@ -99,7 +100,16 @@ Once the package is set up, you can start development. Remember to:
 
 ---
 
-**7️⃣ Update Documentation**
+**7️⃣ Exporting Packages**
+
+- The CI/CD workflow uses `Exporter.ExportPackage` (defined in `Editor/Exporter.cs`) to export your package.
+- By default `Exporter.cs` **ignores `Tests/` folders**.
+- If you add custom folders to be exported, **update** `Exporter.cs` accordingly.
+- `rename.ps1` updates `Exporter.cs` automatically with the new package name.
+
+---
+
+**8️⃣ Update Documentation**
 
 Every new package repository must include:
 
@@ -111,7 +121,7 @@ An updated `README.md` explaining the purpose of the package.
 
 ---
 
-**8️⃣ Enable the Wiki (Optional but Recommended)**
+**9️⃣ Enable the Wiki (Optional but Recommended)**
 
 By default, repositories created from a template **do not have a Wiki enabled**.
 If your package requires documentation, you must activate it manually:
