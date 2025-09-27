@@ -17,22 +17,25 @@ The goal of this template is to:
 - Standardize package structure across the OMGG ecosystem.
 - Reduce setup time for new repositories.
 - Enforce best practices for coding, documentation, and version control.
-- Integrate package exporting through GitHub Actions.
+- Integrate package exporting through GitHub Actions using a shared export script.
 
 ---
 
 ### 📦 What’s Included
 
 - Pre-configured Unity package layout.
+- **Exporter script** (`Exporter.cs`) inside `<package-name>Assets/Editor`:
+  - Defines the `Exporter.ExportPackage` method used by CI/CD workflows.
+  - Ensures all relevant files are exported, while ignoring tests and unwanted content.
 - GitHub Actions for:
   - Unity license validity checking.
-  - Package exporting.
+  - Package exporting via `Exporter.ExportPackage`.
 - Templates for:
   - Pull Requests.
   - Issues.
 - Basic README structure.
 - `.gitignore` and other default configurations.
-- **Project renaming script** to quickly update project name and identifiers after cloning the template.
+- **Project renaming script** (`rename.ps1`) to quickly update project name and identifiers after cloning the template.
 - License files:
   - `LICENSE.md` – Main project license.
   - `ASSET_LICENSE.md` – Asset-specific license and usage terms.
@@ -47,7 +50,7 @@ This wiki contains all the documentation you need to start working with this tem
 |----------|-----------------|
 | [Development Standards](https://github.com/omgg-dev/template-package/wiki/Development-Standard) | Coding conventions, Pull Request templates, and issue guidelines. |
 | [Creating a New Package](https://github.com/omgg-dev/template-package/wiki/Creating-a-New-Package) | Step-by-step guide to start a new package from this template. |
-| [CI/CD Workflows](https://github.com/omgg-dev/template-package/wiki/CI-CD-Workflows) | How package building and exporting work. |
+| [CI/CD Workflows](https://github.com/omgg-dev/template-package/wiki/CI-CD-Workflows) | How package building and exporting work with `Exporter.cs`. |
 | [Package Structure](https://github.com/omgg-dev/template-package/wiki/Package-Structure) | Explanation of the Unity package layout used in this template. |
 
 ---
@@ -66,6 +69,7 @@ This wiki contains all the documentation you need to start working with this tem
 1.  Follow the instructions in Creating a [New Repository](https://github.com/omgg-dev/template-package/wiki/Creating-a-New-Package).
 2.  Customize your package content while keeping the core structure intact.
 3.  Maintain consistency with the [Development Standards](https://github.com/omgg-dev/template-package/wiki/Development-Standard).
+4.  Push on the main branch -> the CI/CD workflow will automatically export your `.unitypackage`.
 
 ---
 
