@@ -3,6 +3,7 @@ OMGG/Package/PACKAGE_NAME
 │── OMGG.PACKAGE_NAME.asmdef
 │── Demo/
 │── Editor/
+│   └── Exporter.cs # CI/CD export script
 │── Resources/
 │── Scripts/
 │── Tests/
@@ -44,6 +45,7 @@ OMGG/Package/PACKAGE_NAME
 │── OMGG.PACKAGE_NAME.asmdef
 │── Demo/
 │── Editor/
+│   └── Exporter.cs # CI/CD export script
 │── Resources/
 │── Scripts/
 │── Tests/
@@ -98,6 +100,7 @@ Split into two subfolders:
 
 ### ✅ Developer Responsibilities
 - Use the `rename.ps1` script after creating the package.
+- Update `Exporter.cs` only if you add folders that must be exported.
 - Add dependencies to the assembly definition only when required.
 - Always provide a **Demo** folder with enough content to understand package usage.
 - Follow the OMGG **Development Standards** for coding, testing, and documentation.
@@ -106,4 +109,5 @@ Split into two subfolders:
 
 ### 📌 Notes
 - The structure above is **mandatory** and ensures consistency across all OMGG packages.
+- `Exporter.cs` ensures CI/CD exports correctly (Tests ignored by default).
 - Failure to provide a proper demo or follow the conventions may delay validation and integration of your package.
