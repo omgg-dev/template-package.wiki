@@ -11,7 +11,7 @@ This page explains the **Continuous Integration / Continuous Deployment (CI/CD)*
 
 The CI/CD workflow automates:
 1.  **License validation** – Ensures the Unity license is valid and not expired before building.
-2.  **Automated package building** – Uses `game-ci/unity-builder` to export a `.unitypackage`.
+2.  **Automated package building** – Uses `game-ci/unity-builder` with the built-in `Exporter.ExportPackage` method.
 3.  **Artifact storage** – Makes the built package available for download in the workflow artifacts.
 
 ---
@@ -69,6 +69,10 @@ Before running, the repository must have these secrets set in **Settings → Sec
 - **Runs on:** windows-latest
 - **Uses:** `game-ci/unity-builder`
 - **Build Method:** `Exporter.ExportPackage` (defined inside the Unity project).
+- **Script Location:** `<package-name>/Assets/Editor/Exporter.cs`
+- **Export rules:**
+  - Includes `Scripts/`, `Resources/`, `Editor/`, `Demo/`.
+  - Excludes `Tests/` folders automatically.
 - **Target Platform:** `StandaloneWindows64` (can be extended for other platforms).
 - **Output:** `.unitypackage` file stored inside:
 ```bash
@@ -93,6 +97,7 @@ template-package/ExportedPackages/
 - **Unity version** → Change `unityVersion` in the workflow file.
 - **Docker image** → Update `dockerImage` to match your Unity version (source: [docker unity-ci](https://hub.docker.com/r/unityci/editor/tags)).
 - **Project path** → Change `projectPath` to your Unity project folder (automatically changed when using `rename.ps1` renaming project script).
+- **Package export rules** → Adjust the `Exporter.cs` script if you want to include/exclude more folders.
 - **License expiration** → Update `stopDate` after renewing your Unity license.
 
 ### 📥 How to Download the Package
@@ -111,6 +116,7 @@ template-package/ExportedPackages/
 - If the license expires, the build will fail until the `UNITY_LICENSE` secret is updated.
 - Always keep the Unity version aligned with OMGG’s development environment.
 - If you add more platforms, update the **matrix** section in `exportPackage`.
+- If you add more folders, make sure to reflect them in `Exporter.cs` so they are properly included/excluded.
 
 ---
 
